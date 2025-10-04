@@ -1,4 +1,4 @@
-# **Introduction to Configuration Management in Kubernetes with Kustomize on AWS**
+# **Mini Project: Introduction to Configuration Management in Kubernetes with Kustomize on AWS**
 
 ## **Project Overview**
 
@@ -480,7 +480,7 @@ git add .
 
 ```bash
 # Commit changes with a descriptive message
-git commit -m "Initial commit - Kubernetes Kustomize project"
+git commit -m "Initial commit - Kubernetes Kustomize on AWS project"
 ```
 
 ```bash
